@@ -12,7 +12,7 @@ public class Employee {
 	
 	
 	@Id
-	@GeneratedValue(strtegy = GenerationType.IDENTITY)
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	//Auto_increment k liye 
 	
 	private int id;	

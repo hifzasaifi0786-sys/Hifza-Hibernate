@@ -1,28 +1,43 @@
 package com.learning.configuration;
 
+import java.util.Properties;
+
 import org.hibernate.SessionFactory;
+import org.hibernate.boot.Metadata;
 import org.hibernate.boot.MetadataSources;
-import org.hibernate.boot.cfgxml.spi.CfgXmlAccessService;
+import org.hibernate.boot.registry.StandardServiceRegistry;
 import org.hibernate.boot.registry.StandardServiceRegistryBuilder;
-import org.hibernate.resource.jdbc.LogicalConnection;
+import org.hibernate.cfg.Environment;
 
 public class HibernateConfiguration {
 public static SessionFactory getSessionFactory() {
-	// StandardServiceRegistry ssr = new StandardServiceRegistryBuilder().configure("hibernate.cfg.xml").build();
 	
-	//Metadata metadata = new MetadataSources(ssr).getMetadataBuilder().build();
-	//SessionFactory factory = metadata.buildSessionFactory();
+	Properties hibernateProperties = new Properties();
+	hibernateProperties.put(Environment.DIALECT,"org.hibernate.dialect.MySQLDialect");
+	hibernateProperties.put(Environment.JAKARTA_JDBC_URL,"jdbc:mysql://localhost:3306/ducat");
+	hibernateProperties.put(Environment.JAKARTA_JDBC_PASSWORD,"saifi");
+	hibernateProperties.put(Environment.SHOW_SQL,"true");
+	hibernateProperties.put(Environment.FORMAT_SQL,"true");
+	
+	
+	
+	
+	
+	 StandardServiceRegistry ssr = new StandardServiceRegistryBuilder().applySettings(hibernateProperties).build();
+	
+	Metadata metadata = new MetadataSources(ssr).addAnnotatedClass(com.learning.entity.Employee.class).getMetadataBuilder().build();
+	SessionFactory factory = metadata.buildSessionFactory();
 
 	
-	//return factory;
+	return factory;
 	
 	//YA  FIR YE
 	
 
-	return new MetadataSources(new StandardServiceRegistryBuilder().configure("hibernate.cfg.xml").build())
+	//return new MetadataSources(new StandardServiceRegistryBuilder().configure("hibernate.cfg.xml").build())
 
 	
-	.getMetadataBuilder().build().buildSessionFactory();
+	//.getMetadataBuilder().build().buildSessionFactory();
 	
 	//java mapping file ha usse hm annotation based usse hm java m achange kr skte hai 
 	//always annotation based he rhega iskaa logic 
