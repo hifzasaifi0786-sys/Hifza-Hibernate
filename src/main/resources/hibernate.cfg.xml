@@ -22,7 +22,7 @@
 
 
 
-<mapping resource="employee.hbm.xml"/>
+<mapping class="com.learning.entity.Employee"/>
 
 
 </session-factory>
