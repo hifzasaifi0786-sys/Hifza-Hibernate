@@ -7,3 +7,66 @@
 2026-12-15 17:57:46.053: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-15 17:57:46.053: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-15 17:57:46.872: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 19:52:26.530: [INFO] CurrentProfilePath: C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 19:52:26.530: [INFO] Profiles total count: 1
+2026-12-15 19:52:26.530: [INFO] Profile: name=Profile 1 path=C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-15 19:52:26.530: [INFO] LastUsedProfileDir: C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 19:52:26.530: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 19:52:26.530: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 19:52:26.530: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 19:52:26.530: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 19:58:16.332: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 20:23:02.708: [INFO] CurrentProfilePath: C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 20:23:02.708: [INFO] Profiles total count: 1
+2026-12-15 20:23:02.708: [INFO] Profile: name=Profile 1 path=C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-15 20:23:02.708: [INFO] LastUsedProfileDir: C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 20:23:02.708: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 20:23:02.708: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 20:23:02.708: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 20:23:02.708: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 20:33:47.987: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 20:39:02.155: [INFO] CurrentProfilePath: C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 20:39:02.155: [INFO] Profiles total count: 1
+2026-12-15 20:39:02.155: [INFO] Profile: name=Profile 1 path=C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-15 20:39:02.155: [INFO] LastUsedProfileDir: C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 20:39:02.155: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 20:39:02.155: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 20:39:02.155: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 20:39:02.155: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 20:39:09.133: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 20:41:52.494: [INFO] CurrentProfilePath: C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 20:41:52.494: [INFO] Profiles total count: 1
+2026-12-15 20:41:52.494: [INFO] Profile: name=Profile 1 path=C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-15 20:41:52.494: [INFO] LastUsedProfileDir: C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 20:41:52.494: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 20:41:52.494: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 20:41:52.494: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 20:41:52.494: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 20:43:59.201: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 20:50:22.337: [INFO] CurrentProfilePath: C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 20:50:22.337: [INFO] Profiles total count: 1
+2026-12-15 20:50:22.337: [INFO] Profile: name=Profile 1 path=C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-15 20:50:22.337: [INFO] LastUsedProfileDir: C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 20:50:22.337: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 20:50:22.338: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 20:50:22.338: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 20:50:22.338: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 20:54:12.779: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-16 04:43:29.449: [INFO] CurrentProfilePath: C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-16 04:43:29.450: [INFO] Profiles total count: 1
+2026-12-16 04:43:29.450: [INFO] Profile: name=Profile 1 path=C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-16 04:43:29.450: [INFO] LastUsedProfileDir: C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-16 04:43:29.450: [INFO] OnDoneLoading sync enabled: 0
+2026-12-16 04:43:29.450: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-16 04:43:29.450: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-16 04:43:29.450: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-16 04:43:30.815: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-16 05:08:32.046: [INFO] CurrentProfilePath: C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-16 05:08:32.046: [INFO] Profiles total count: 1
+2026-12-16 05:08:32.046: [INFO] Profile: name=Profile 1 path=C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-16 05:08:32.046: [INFO] LastUsedProfileDir: C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-16 05:08:32.046: [INFO] OnDoneLoading sync enabled: 0
+2026-12-16 05:08:32.046: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-16 05:08:32.046: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-16 05:08:32.046: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-16 05:22:19.309: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
