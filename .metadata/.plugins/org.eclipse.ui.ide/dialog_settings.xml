@@ -76,10 +76,11 @@
 		<item key="SmartImportRootWizardPage.STORE_NESTED_PROJECTS" value="true"/>
 		<item key="SmartImportRootWizardPage.STORE_CONFIGURE_NATURES" value="true"/>
 		<list key="org.eclipse.ui.internal.wizards.datatransfer.SmartImportRootWizardPage.knownSources">
+			<item value="C:\Users\HIFZB\Documents\GitHub\Hifza-Hibernate"/>
 			<item value="C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate"/>
 		</list>
 		<section name="SmartImportWizard.dialogBounds">
-			<item key="DIALOG_X_ORIGIN" value="-117"/>
+			<item key="DIALOG_X_ORIGIN" value="7"/>
 			<item key="DIALOG_Y_ORIGIN" value="7"/>
 			<item key="DIALOG_WIDTH" value="891"/>
 			<item key="DIALOG_HEIGHT" value="637"/>

@@ -1,0 +1,40 @@
+package com.learning.main;
+
+
+import org.hibernate.cfg.Configuration;
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.Transaction;
+
+import com.learning.configuration.HibernateConfiguration;
+import com.learning.entity.Employee;
+
+
+
+
+public class main {
+
+
+public static void main(String[] args) {
+
+Employee e = new Employee("AKASH", "Male",60000);	
+e.setId(1);
+
+//DETACHED K LIYE ID 
+//Configuration cfg = new Configuration().configure("hibernate.cfg.xml");
+
+SessionFactory sessionFactory = HibernateConfiguration.getSessionFactory();//ye hai session factory ka obj
+	Session session = sessionFactory.openSession();
+
+	Transaction transaction = session.beginTransaction();
+	
+	//ye heavy weighted hai
+session.persist(e);
+transaction.commit();
+sessionFactory.close();
+
+
+
+}	
+	
+}
