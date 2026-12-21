@@ -1,5 +1,6 @@
 package com.learning.configuration;
 
+import java.time.Year;
 import java.util.Properties;
 
 import org.hibernate.SessionFactory;
@@ -17,39 +18,20 @@ public static SessionFactory getSessionFactory() {
 	hibernateProperties.put(Environment.JAKARTA_JDBC_URL,"jdbc:mysql://localhost:3306/ducat");
 	hibernateProperties.put(Environment.JAKARTA_JDBC_USER,"root");
 	hibernateProperties.put(Environment.JAKARTA_JDBC_PASSWORD,"saifi");
-	hibernateProperties.put(Environment.HBM2DDL_AUTO,"update");
+	hibernateProperties.put(Environment.HBM2DDL_AUTO,"create");
 	hibernateProperties.put(Environment.SHOW_SQL,"true");
 	hibernateProperties.put(Environment.FORMAT_SQL,"true");
 	
 	
 	
 	
-	
-	 StandardServiceRegistry ssr = new StandardServiceRegistryBuilder().applySettings(hibernateProperties).build();
-	
-	Metadata metadata = new MetadataSources(ssr).addAnnotatedClass(com.learning.entity.Employee.class).getMetadataBuilder().build();
-	SessionFactory factory = metadata.buildSessionFactory();
 
 	
-	return factory;
-	
-	//YA  FIR YE
-	
 
-	//return new MetadataSources(new StandardServiceRegistryBuilder().configure("hibernate.cfg.xml").build())
+	return new MetadataSources(new StandardServiceRegistryBuilder().configure("hibernate.cfg.xml").build())
 
 	
-	//.getMetadataBuilder().build().buildSessionFactory();
-	
-	//java mapping file ha usse hm annotation based usse hm java m achange kr skte hai 
-	//always annotation based he rhega iskaa logic 
-	//ussse kahenge jisme hm annotation laga le
-	//annotatin based ka entity package m employee class m
-	//is class m annotation lgegi 
+	.getMetadataBuilder().build().buildSessionFactory();
 	
 	
-	//bt jo cofiguration file hai usse hm java based m change krte h java based uuse kahenge
-	//.java based h
-//cfg ka logic yhi likha jyega iise claas m
-
 }}
