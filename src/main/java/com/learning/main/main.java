@@ -27,9 +27,30 @@ SessionFactory sessionFactory = HibernateConfiguration.getSessionFactory();//ye 
 	Transaction transaction = session.beginTransaction();
 	
 	//ye heavy weighted hai
-session.persist(e);
-transaction.commit();
+//session.persist(e);
+//transaction.commit();
 
-}	
+	//ye hmm get se fetch krenge//
+	
+	
+	//Employee employee = session.get(Employee.class, 1);
+//get ki jagah find bhi use kr skte hai 
+	//Employee employee = session.find(Employee.class, 3);
+//get ki jagah ek or bhi method use kr skte hai jiska naam h load 
+
+session.load(e, 4);
+	
+
+System.out.println(e);
+
+sessionFactory.close();
+
+
+
+
+
+
+
+}
 	
 }
