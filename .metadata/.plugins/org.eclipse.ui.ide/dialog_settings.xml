@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<list key="installedFeatures">
+		<item value="org.eclipse.buildship:3.1.12.v20260915-0911"/>
+		<item value="org.eclipse.cdt.native.source:12.4.0.202603041756"/>
+		<item value="org.eclipse.cdt.native:12.4.0.202603041756"/>
+		<item value="org.eclipse.egit.gitflow.feature:8.0.0.202612020050-r"/>
+		<item value="org.eclipse.egit:8.0.0.202612020050-r"/>
+		<item value="org.eclipse.emf.codegen:2.29.0.v20251210-1145"/>
+		<item value="org.eclipse.emf.common:2.38.0.v20251210-1145"/>
+		<item value="org.eclipse.emf.ecore.edit:2.17.0.v20250910-1205"/>
+		<item value="org.eclipse.emf.ecore:2.43.0.v20251210-1145"/>
+		<item value="org.eclipse.emf.edit:2.24.0.v20250910-1205"/>
+		<item value="org.eclipse.epp.mpc:1.14.0.v20261120-0748"/>
+		<item value="org.eclipse.help:2.3.2800.v20261125-2300"/>
+		<item value="org.eclipse.jdt:3.20.800.v20261125-2300"/>
+		<item value="org.eclipse.jgit.gpg.bc:7.6.0.202603022253-r"/>
+		<item value="org.eclipse.jgit.http.apache:7.6.0.202603022253-r"/>
+		<item value="org.eclipse.jgit.lfs:8.0.0.202612020050-r"/>
+		<item value="org.eclipse.jgit.ssh.apache:7.6.0.202603022253-r"/>
+		<item value="org.eclipse.jgit:8.0.0.202612020050-r"/>
+		<item value="org.eclipse.jst.common.fproj.enablement.jdt:3.41.0.v202601060332"/>
+		<item value="org.eclipse.justj.openjdk.hotspot.jre.full:25.0.2.v20260203-1141"/>
+		<item value="org.eclipse.m2e.feature:2.11.100.20261202-0944"/>
+		<item value="org.eclipse.m2e.logback.feature:2.7.400.20261109-0631"/>
+		<item value="org.eclipse.m2e.wtp.feature:1.6.3.20261022-1832"/>
+		<item value="org.eclipse.mylyn.wikitext.feature:4.13.0.v20261127-0822"/>
+		<item value="org.eclipse.pde:3.16.900.v20261125-2300"/>
+		<item value="org.eclipse.platform:4.42.0.v20261125-2300"/>
+		<item value="org.eclipse.rcp:4.42.0.v20261125-2300"/>
+		<item value="org.eclipse.wst.common.fproj:3.41.0.v202601060332"/>
+		<item value="org.jboss.tools.m2e.wro4j.feature:1.2.1.202301111328"/>
+		<item value="org.sonatype.m2e.egit.feature:0.17.0.202209271423"/>
+	</list>
+	<section name="NewWizardAction">
+		<section name="NewWizard.dialogBounds">
+			<item key="DIALOG_X_ORIGIN" value="0"/>
+			<item key="DIALOG_Y_ORIGIN" value="0"/>
+			<item key="DIALOG_WIDTH" value="525"/>
+			<item key="DIALOG_HEIGHT" value="500"/>
+			<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-15|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		</section>
+	</section>
+	<section name="ExternalProjectImportWizard">
+		<item key="WizardProjectsImportPage.STORE_NESTED_PROJECTS" value="false"/>
+		<item key="WizardProjectsImportPage.STORE_COPY_PROJECT_ID" value="true"/>
+		<item key="WizardProjectsImportPage.STORE_ARCHIVE_SELECTED" value="false"/>
+		<item key="WizardProjectsImportPage.STORE_CLOSE_CREATED_PROJECTS_ID" value="false"/>
+		<item key="WizardProjectsImportPage.STORE_HIDE_CONFLICTING_PROJECTS_ID" value="false"/>
+		<list key="WizardProjectsImportPage.STORE_DIRECTORIES">
+			<item value="C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate"/>
+			<item value="C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE"/>
+		</list>
+		<list key="WizardProjectsImportPage.STORE_ARCHIVES">
+			<item value=""/>
+		</list>
+		<section name="ExternalProjectImportWizard.dialogBounds">
+			<item key="DIALOG_X_ORIGIN" value="133"/>
+			<item key="DIALOG_Y_ORIGIN" value="76"/>
+			<item key="DIALOG_WIDTH" value="641"/>
+			<item key="DIALOG_HEIGHT" value="722"/>
+			<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-15|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		</section>
+	</section>
+	<section name="ChooseWorkspaceDialogSettings">
+		<item key="DIALOG_X_ORIGIN" value="62"/>
+		<item key="DIALOG_Y_ORIGIN" value="211"/>
+	</section>
+	<section name="WORKBENCH_SETTINGS">
+		<list key="ENABLED_TRANSFERS">
+		</list>
+	</section>
+	<section name="SmartImportWizard">
+		<item key="SmartImportRootWizardPage.STORE_HIDE_ALREADY_OPEN" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_CLOSE_IMPORTED" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_NESTED_PROJECTS" value="true"/>
+		<item key="SmartImportRootWizardPage.STORE_CONFIGURE_NATURES" value="true"/>
+		<list key="org.eclipse.ui.internal.wizards.datatransfer.SmartImportRootWizardPage.knownSources">
+			<item value="C:\Users\HIFZB\Documents\GitHub\Hifza-Hibernate"/>
+			<item value="C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate"/>
+		</list>
+		<section name="SmartImportWizard.dialogBounds">
+			<item key="DIALOG_X_ORIGIN" value="7"/>
+			<item key="DIALOG_Y_ORIGIN" value="7"/>
+			<item key="DIALOG_WIDTH" value="891"/>
+			<item key="DIALOG_HEIGHT" value="637"/>
+			<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-15|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		</section>
+	</section>
+	<section name="org.eclipse.ui.dialogs.FilteredResourcesSelectionDialog">
+		<item key="ShowStatusLine" value="true"/>
+		<item key="History" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;&#x0D;&#x0A;&lt;History&gt;&#x0D;&#x0A;&lt;historyRootNode/&gt;&#x0D;&#x0A;&lt;/History&gt;"/>
+		<item key="ShowDerived" value="false"/>
+		<item key="FilterByLocation" value="false"/>
+		<item key="WorkingSet" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;&#x0D;&#x0A;&lt;workingSet workingSetName=&quot;&quot;/&gt;"/>
+		<section name="DialogBoundsSettings">
+			<item key="DIALOG_HEIGHT" value="500"/>
+			<item key="DIALOG_WIDTH" value="600"/>
+			<item key="DIALOG_X_ORIGIN" value="90"/>
+			<item key="DIALOG_Y_ORIGIN" value="78"/>
+			<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-15|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		</section>
+	</section>
+</section>
