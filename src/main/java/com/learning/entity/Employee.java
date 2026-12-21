@@ -5,8 +5,9 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.OneToOne;
 
-@Entity(name = "hclEmp")
+@Entity
 public class Employee {
 
 	
@@ -20,6 +21,10 @@ public class Employee {
 	
 	@Column(name = "emp_sal")
 	private int salary;
+	//yaha pr has a relation declare kr diya 
+	@OneToOne
+	private Address address;//ye relation one 2 one wala haiiski mapping krni pdegi  
+	
 	public Employee() {
 		super();
 		// TODO Auto-generated constructor stub
