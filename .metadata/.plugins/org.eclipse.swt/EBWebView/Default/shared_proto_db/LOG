@@ -1,3 +1,5 @@
-2026/12/16-10:38:32.065 5a18 Reusing MANIFEST C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/MANIFEST-000001
-2026/12/16-10:38:32.066 5a18 Recovering log #3
-2026/12/16-10:38:32.066 5a18 Reusing old log C:\Users\HIFZB\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\Hifza-Hibernate\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/000003.log 
+2026/12/21-14:46:31.578 4838 Recovering log #3
+2026/12/21-14:46:31.578 4838 Level-0 table #3: started
+2026/12/21-14:46:31.590 4838 Level-0 table #3: 2920 bytes OK
+2026/12/21-14:46:31.613 4838 Delete type=0 #3
+2026/12/21-14:46:31.613 4838 Delete type=3 #1
