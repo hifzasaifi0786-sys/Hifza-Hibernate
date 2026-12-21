@@ -17,7 +17,7 @@ public class main {
 
 public static void main(String[] args) {
 
-Employee e = new Employee("Rinki", "Female",60000);	
+Employee e = new Employee("madhav", "Male",60000);	
 
 
 SessionFactory sessionFactory = HibernateConfiguration.getSessionFactory();//ye hai session factory ka obj

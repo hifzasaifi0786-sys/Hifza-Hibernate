@@ -18,7 +18,7 @@ public static SessionFactory getSessionFactory() {
 	hibernateProperties.put(Environment.JAKARTA_JDBC_URL,"jdbc:mysql://localhost:3306/ducat");
 	hibernateProperties.put(Environment.JAKARTA_JDBC_USER,"root");
 	hibernateProperties.put(Environment.JAKARTA_JDBC_PASSWORD,"saifi");
-	hibernateProperties.put(Environment.HBM2DDL_AUTO,"create");
+	hibernateProperties.put(Environment.HBM2DDL_AUTO,"update");
 	
 	hibernateProperties.put(Environment.SHOW_SQL,"true");
 	hibernateProperties.put(Environment.FORMAT_SQL,"true");
