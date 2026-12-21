@@ -1,6 +1,6 @@
 package com.learning.entity;
 
-import jakarta.persistence.Column;
+//import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -19,12 +19,17 @@ public class Employee {
 	private int id;	
 	private String name,gender;	
 	
-	@Column(name = "emp_sal")
+
 	private int salary;
-	//yaha pr has a relation declare kr diya 
 	@OneToOne
 	private Address address;//ye relation one 2 one wala haiiski mapping krni pdegi  
 	
+	public Address getAddress() {
+		return address;
+	}
+	public void setAddress(Address address) {
+		this.address = address;
+	}
 	public Employee() {
 		super();
 		// TODO Auto-generated constructor stub
@@ -62,7 +67,8 @@ public class Employee {
 	}
 	@Override
 	public String toString() {
-		return "Employee [id=" + id + ", name=" + name + ", gender=" + gender + ", salary=" + salary + "]";
+		return "Employee [id=" + id + ", name=" + name + ", gender=" + gender + ", salary=" + salary + ", address="
+				+ address + "]";
 	}	
 		
 

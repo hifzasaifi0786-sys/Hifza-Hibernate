@@ -1,10 +1,9 @@
 package com.learning.configuration;
 
-import java.time.Year;
+
 import java.util.Properties;
 
 import org.hibernate.SessionFactory;
-import org.hibernate.boot.Metadata;
 import org.hibernate.boot.MetadataSources;
 import org.hibernate.boot.registry.StandardServiceRegistry;
 import org.hibernate.boot.registry.StandardServiceRegistryBuilder;
@@ -28,9 +27,10 @@ public static SessionFactory getSessionFactory() {
 
 	
 
-	return new MetadataSources(new StandardServiceRegistryBuilder().configure("hibernate.cfg.xml").build())
 
-	
+	return new MetadataSources(new StandardServiceRegistryBuilder().applySettings(hibernateProperties).build()).addAnnotatedClass(com.learning.entity.Employee.class).addAnnotatedClass(com.learning.entity.Address.class)
+
+
 	.getMetadataBuilder().build().buildSessionFactory();
 	
 	
