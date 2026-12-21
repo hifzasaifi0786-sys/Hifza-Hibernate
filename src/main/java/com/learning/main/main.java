@@ -17,18 +17,20 @@ public class main {
 
 public static void main(String[] args) {
 
-Employee e = new Employee("amit", "Male",60000);	
+Employee e = new Employee("madhav", "Male",60000);	
 
-//Configuration cfg = new Configuration().configure("hibernate.cfg.xml");
 
 SessionFactory sessionFactory = HibernateConfiguration.getSessionFactory();//ye hai session factory ka obj
 	Session session = sessionFactory.openSession();
 
 	Transaction transaction = session.beginTransaction();
 	
-	//ye heavy weighted hai
+	
 session.persist(e);
 transaction.commit();
+sessionFactory.close();
+
+
 
 }	
 	
