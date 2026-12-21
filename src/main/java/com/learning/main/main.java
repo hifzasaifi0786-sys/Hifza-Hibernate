@@ -17,7 +17,7 @@ public class main {
 
 public static void main(String[] args) {
 
-Employee e = new Employee("amit", "Male",60000);	
+Employee e = new Employee();	
 
 //Configuration cfg = new Configuration().configure("hibernate.cfg.xml");
 
