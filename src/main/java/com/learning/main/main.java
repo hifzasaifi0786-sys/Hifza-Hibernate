@@ -46,11 +46,11 @@ SessionFactory sessionFactory = HibernateConfiguration.getSessionFactory();//ye 
 
 	Transaction transaction =  session.beginTransaction();
 	
-//	session.persist(employee1);
-//	session.persist(address1);
-//	session.persist(address2);
-//	session.persist(address3);
-//	session.persist(address4);
+	session.persist(employee1);
+	session.persist(address1);
+	session.persist(address2);
+	session.persist(address3);
+	session.persist(address4);
 	//AGE ADDRESS SE EMPLOYEE NIKALNA HO TOH BY DORECTIONAL KRNA PDTA HAI EXTREA COLUMN ADD KRNA HOTA H
 
 
@@ -58,9 +58,7 @@ SessionFactory sessionFactory = HibernateConfiguration.getSessionFactory();//ye 
 //transaction.commit();
 	//employee se address kaise nikale
 	
-//Employee employee = session.find(Employee.class, 1);
-//	System.out.println(employee);
-//	System.out.println(employee.getAddress());
+	
 //	
 	
 	//isse getadd ko call krenge
@@ -77,10 +75,13 @@ SessionFactory sessionFactory = HibernateConfiguration.getSessionFactory();//ye 
 	
 	
 	//address se employee nikalna ho toh 
-	session.persist(employee1);
+//.session.persist(employee1);
 	
 	transaction.commit();
 	
+	Employee employee = session.find(Employee.class, 1);
+	System.out.println(employee);
+	System.out.println(employee.getAddress());
 	
 	Address add1 = session.find(Address.class,address1.getId());
 	Address add2 = session.find(Address.class,address2.getId());

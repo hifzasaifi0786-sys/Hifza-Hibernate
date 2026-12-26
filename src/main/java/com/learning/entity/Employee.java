@@ -25,7 +25,8 @@ public class Employee {
 	
 
 	private int salary;
-	@OneToMany(cascade = CascadeType.ALL)
+	@OneToMany(mappedBy = "employee")//mapped by se extra table generate  nhi hoti hai 
+	
 	private List<Address> address;//ye relation one 2 one wala haiiski mapping krni pdegi  
 	
 	
