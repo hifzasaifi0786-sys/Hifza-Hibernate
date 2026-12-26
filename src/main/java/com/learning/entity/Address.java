@@ -4,6 +4,7 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.ManyToOne;
 import jakarta.persistence.OneToOne;
 import jakarta.persistence.GenerationType;
 
@@ -17,15 +18,20 @@ public class Address {
 	private int id;
 private String city,state;
 
-//@OneToOne(mappedBy = "address")
-//private Employee employee;
+//AGE ADDRESS SE EMPLOYEE NIKALNA HO TOH BY DORECTIONAL KRNA PDTA HAI EXTREA COLUMN ADD KRNA HOTA H
+//is annotaion lgega many to one
+@ManyToOne
 
-//public Employee getEmployee() {
-	//return employee;
-//}
-//public void setEmployee(Employee employee) {
-	//this.employee = employee;
-//}
+private Employee employee;
+
+
+public Employee getEmployee() {
+	return employee;
+}
+public void setEmployee(Employee employee) {
+	this.employee = employee;
+}
+
 public Address() {
 	super();
 	// TODO Auto-generated constructor stub
