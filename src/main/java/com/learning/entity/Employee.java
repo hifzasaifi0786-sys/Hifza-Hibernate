@@ -6,14 +6,14 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.OneToOne;
-
+import jakarta.persistence.CascadeType;
 @Entity
 public class Employee {
 
 	
 	
 	@Id
-	@GeneratedValue(strategy = GenerationType.IDENTITY)
+	//@GeneratedValue(strategy = GenerationType.IDENTITY)
 	//Auto_increment k liye 
 	
 	private int id;	
@@ -21,7 +21,7 @@ public class Employee {
 	
 
 	private int salary;
-	@OneToOne
+	@OneToOne(cascade = CascadeType.ALL)
 	private Address address;//ye relation one 2 one wala haiiski mapping krni pdegi  
 	
 	public Address getAddress() {
