@@ -5,7 +5,11 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.OneToMany;
 import jakarta.persistence.OneToOne;
+
+import java.util.List;
+
 import jakarta.persistence.CascadeType;
 @Entity
 public class Employee {
@@ -13,7 +17,7 @@ public class Employee {
 	
 	
 	@Id
-	//@GeneratedValue(strategy = GenerationType.IDENTITY)
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	//Auto_increment k liye 
 	
 	private int id;	
@@ -21,13 +25,14 @@ public class Employee {
 	
 
 	private int salary;
-	@OneToOne(cascade = CascadeType.ALL)
-	private Address address;//ye relation one 2 one wala haiiski mapping krni pdegi  
+	@OneToMany
+	private List<Address> address;//ye relation one 2 one wala haiiski mapping krni pdegi  
 	
-	public Address getAddress() {
+	
+	public List<Address> getAddress() {
 		return address;
 	}
-	public void setAddress(Address address) {
+	public void setAddress(List<Address> address) {
 		this.address = address;
 	}
 	public Employee() {
